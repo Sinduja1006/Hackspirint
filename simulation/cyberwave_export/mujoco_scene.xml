@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="env_53d92fa7-e155-48e3-a1d6-37702a5f1dfd">
+  <compiler angle="radian" autolimits="true" assetdir="assets" />
+  <option integrator="implicitfast" noslip_iterations="10" />
+  <default>
+    <default class="robot">
+      <default class="motor">
+        <joint />
+        <motor gear="1" />
+      </default>
+      <default class="visual">
+        <geom contype="0" conaffinity="0" group="2" density="0" />
+      </default>
+      <default class="collision">
+        <geom condim="3" contype="1" conaffinity="1" priority="1" group="3" solref="0.02 1" solimp="0.7 0.9 0.02" friction="0.6 0.005 0.005" />
+      </default>
+    </default>
+  </default>
+  <asset>
+    <texture name="procedural__forest_ground__0_material__img_tex" type="2d" file="procedural__forest_ground__0_material__img.png" /><material name="7349844db6cc4d26943fdddd8ed54842__rover_262626" rgba="0.149 0.149 0.149 1.0" />
+    <material name="7349844db6cc4d26943fdddd8ed54842__rover_000000" rgba="0.0 0.0 0.0 1.0" />
+    <material name="7349844db6cc4d26943fdddd8ed54842__rover_272727" rgba="0.1529 0.1529 0.1529 1.0" />
+    <material name="7349844db6cc4d26943fdddd8ed54842__rover_2e2e2e" rgba="0.1804 0.1804 0.1804 1.0" />
+    <material name="7349844db6cc4d26943fdddd8ed54842__rover_898989" rgba="0.5373 0.5373 0.5373 0.3686" />
+    <material name="procedural__forest_ground__0_material" rgba="1 1 1 1" texture="procedural__forest_ground__0_material__img_tex" />
+    <material name="procedural__ce1181e7_abe1_4fdf_894e_1eed30a00e41__0_material" rgba="0.39215686274509803 0.4549019607843137 0.5450980392156862 1.0" />
+    <material name="procedural__20239ac7_5ae3_4521_924d_53f6bf83915c__0_material" rgba="0.5803921568627451 0.6392156862745098 0.7215686274509804 1.0" />
+    <material name="procedural__87c3cdcb_67e0_4a8b_9124_abd58dbb6985__0_material" rgba="0.39215686274509803 0.4549019607843137 0.5450980392156862 1.0" />
+    <material name="cyberwave_ground_plane_material" rgba="0.3 0.3 0.3 1.0" />
+    <mesh name="rover_payload_262626" file="rover_payload_262626.stl" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="rover_payload" file="rover_payload.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="rplidar_s2" file="rplidar_s2.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="flipper_chassis" file="flipper_chassis.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="flipper_track" file="flipper_track.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="pro_tire" file="pro_tire.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="rover_payload_898989" file="rover_payload_898989.stl" scale="1.0 1.0 1.0" inertia="shell" />
+  <mesh name="procedural__forest_ground__0_material__mesh" file="procedural__forest_ground__0_material__mesh.obj" /></asset>
+  <worldbody>
+    <body name="7349844db6cc4d26943fdddd8ed54842__base_link" pos="0.0 0.0 0.22178065555921092" quat="1.0 0.0 0.0 0.0">
+      <joint name="7349844db6cc4d26943fdddd8ed54842__spawn" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+      <body name="7349844db6cc4d26943fdddd8ed54842__chassis_link" pos="0.0 0.0 0.125" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="4.53592" pos="0.0 0.0 0.0" diaginertia="0.028064 0.08226 0.10258" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="0.5003981633553667 0.49999984146591736 0.49960183664463337 0.49999984146591736" class="visual" contype="0" conaffinity="0" type="mesh" mesh="flipper_chassis" material="7349844db6cc4d26943fdddd8ed54842__rover_272727" />
+        <geom group="2" pos="0.0 0.11 0.0" quat="3.277103124619721e-05 3.274494518105728e-05 0.7073882684081113 -0.7068251803468818" class="visual" contype="0" conaffinity="0" type="mesh" mesh="flipper_track" material="7349844db6cc4d26943fdddd8ed54842__rover_272727" />
+        <geom group="2" pos="0.0 -0.11 0.0" quat="3.277103124619721e-05 3.274494518105728e-05 0.7073882684081113 -0.7068251803468818" class="visual" contype="0" conaffinity="0" type="mesh" mesh="flipper_track" material="7349844db6cc4d26943fdddd8ed54842__rover_272727" />
+        <geom group="3" pos="0.0 0.11 0.0" quat="3.277103124619721e-05 3.274494518105728e-05 0.7073882684081113 -0.7068251803468818" class="collision" type="mesh" mesh="flipper_track" contype="1" conaffinity="1" />
+        <geom group="3" pos="0.0 -0.11 0.0" quat="3.277103124619721e-05 3.274494518105728e-05 0.7073882684081113 -0.7068251803468818" class="collision" type="mesh" mesh="flipper_track" contype="1" conaffinity="1" />
+        <geom group="3" pos="0.0 0.0 0.0" quat="0.5003981633553667 0.49999984146591736 0.49960183664463337 0.49999984146591736" class="collision" type="mesh" mesh="flipper_chassis" contype="1" conaffinity="1" />
+        <body name="7349844db6cc4d26943fdddd8ed54842__payload_link" pos="0.0 0.0 0.0513" quat="1.0 0.0 0.0 0.0">
+          <inertial mass="2.95" pos="-0.01 0.0 0.0447" diaginertia="0.018398 0.04064 0.05396" />
+          <geom group="2" pos="0.0 0.0115 0.0447" quat="0.5003981633553667 0.49999984146591736 0.49960183664463337 0.49999984146591736" class="visual" contype="0" conaffinity="0" type="mesh" mesh="rover_payload_262626" material="7349844db6cc4d26943fdddd8ed54842__rover_262626" />
+          <geom group="3" pos="0.0 0.0115 0.0447" quat="0.5003981633553667 0.49999984146591736 0.49960183664463337 0.49999984146591736" class="collision" type="mesh" mesh="rover_payload" contype="1" conaffinity="1" />
+          <body name="7349844db6cc4d26943fdddd8ed54842__lidar_link" pos="0.174 0.0 0.145" quat="4.632679487995776e-05 0.0 0.0 0.999999998926914">
+            <inertial mass="0.19" pos="0.0 0.0 0.0" diaginertia="0.000116505 0.000131444 0.000200077" />
+            <geom group="2" pos="0.0 0.0 0.0" quat="3.277103124619721e-05 -3.274494518105728e-05 -0.7068251803468818 0.7073882684081113" class="visual" contype="0" conaffinity="0" type="mesh" mesh="rplidar_s2" material="7349844db6cc4d26943fdddd8ed54842__rover_000000" />
+            <geom group="3" pos="0.0 0.0 0.0" quat="3.277103124619721e-05 -3.274494518105728e-05 -0.7068251803468818 0.7073882684081113" class="collision" type="mesh" mesh="rplidar_s2" contype="1" conaffinity="1" />
+          </body>
+          <body name="7349844db6cc4d26943fdddd8ed54842__imu_link" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+            <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+            <site name="7349844db6cc4d26943fdddd8ed54842__imu_site" group="4" pos="0.0 0.0 0.0" />
+          </body>
+          <body name="7349844db6cc4d26943fdddd8ed54842__payload_lid_link" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+            <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+            <geom group="2" pos="0.0 0.0115 0.0447" quat="0.5003981633553667 0.49999984146591736 0.49960183664463337 0.49999984146591736" class="visual" contype="0" conaffinity="0" type="mesh" mesh="rover_payload_898989" material="7349844db6cc4d26943fdddd8ed54842__rover_898989" />
+          </body>
+        </body>
+        <body name="7349844db6cc4d26943fdddd8ed54842__fr_wheel_link" pos="0.1415 -0.18 0.0" quat="1.0 0.0 0.0 0.0">
+          <joint name="7349844db6cc4d26943fdddd8ed54842__fr_wheel_to_chassis" type="hinge" axis="0.0 1.0 0.0" limited="false" />
+          <inertial mass="1.25" pos="0.0 0.0 0.0" diaginertia="0.005645 0.01008 0.005645" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="0.7073882691671998 -0.706825181105366 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="pro_tire" material="7349844db6cc4d26943fdddd8ed54842__rover_2e2e2e" />
+          <geom group="3" pos="0.0 0.0 0.0" quat="0.7073882691671998 -0.706825181105366 0.0 0.0" class="collision" type="mesh" mesh="pro_tire" contype="1" conaffinity="1" />
+        </body>
+        <body name="7349844db6cc4d26943fdddd8ed54842__fl_wheel_link" pos="0.1415 0.18 0.0" quat="1.0 0.0 0.0 0.0">
+          <joint name="7349844db6cc4d26943fdddd8ed54842__fl_wheel_to_chassis" type="hinge" axis="0.0 1.0 0.0" limited="false" />
+          <inertial mass="1.25" pos="0.0 0.0 0.0" diaginertia="0.005645 0.01008 0.005645" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="0.7073882691671998 0.706825181105366 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="pro_tire" material="7349844db6cc4d26943fdddd8ed54842__rover_2e2e2e" />
+          <geom group="3" pos="0.0 0.0 0.0" quat="0.7073882691671998 0.706825181105366 0.0 0.0" class="collision" type="mesh" mesh="pro_tire" contype="1" conaffinity="1" />
+        </body>
+        <body name="7349844db6cc4d26943fdddd8ed54842__rr_wheel_link" pos="-0.145 -0.18 0.0" quat="1.0 0.0 0.0 0.0">
+          <joint name="7349844db6cc4d26943fdddd8ed54842__rr_wheel_to_chassis" type="hinge" axis="0.0 1.0 0.0" limited="false" damping="0.2" armature="0.001" />
+          <inertial mass="1.25" pos="0.0 0.0 0.0" diaginertia="0.005645 0.01008 0.005645" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="3.277103124619721e-05 3.274494518105728e-05 0.7068251803468818 0.7073882684081113" class="visual" contype="0" conaffinity="0" type="mesh" mesh="pro_tire" material="7349844db6cc4d26943fdddd8ed54842__rover_2e2e2e" />
+          <geom group="3" pos="0.0 0.0 0.0" quat="3.277103124619721e-05 3.274494518105728e-05 0.7068251803468818 0.7073882684081113" class="collision" type="mesh" mesh="pro_tire" contype="1" conaffinity="1" />
+        </body>
+        <body name="7349844db6cc4d26943fdddd8ed54842__rl_wheel_link" pos="-0.145 0.18 0.0" quat="1.0 0.0 0.0 0.0">
+          <joint name="7349844db6cc4d26943fdddd8ed54842__rl_wheel_to_chassis" type="hinge" axis="0.0 1.0 0.0" limited="false" damping="0.2" armature="0.001" />
+          <inertial mass="1.25" pos="0.0 0.0 0.0" diaginertia="0.005645 0.01008 0.005645" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="3.277103124619721e-05 -3.274494518105728e-05 -0.7068251803468818 0.7073882684081113" class="visual" contype="0" conaffinity="0" type="mesh" mesh="pro_tire" material="7349844db6cc4d26943fdddd8ed54842__rover_2e2e2e" />
+          <geom group="3" pos="0.0 0.0 0.0" quat="3.277103124619721e-05 -3.274494518105728e-05 -0.7068251803468818 0.7073882684081113" class="collision" type="mesh" mesh="pro_tire" contype="1" conaffinity="1" />
+        </body>
+      </body>
+    </body>
+    <body name="procedural__forest_ground__0" pos="0.0 0.0 -0.05" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" class="visual" contype="0" conaffinity="0" type="mesh" material="procedural__forest_ground__0_material" mesh="procedural__forest_ground__0_material__mesh" />
+      <geom group="3" name="procedural__forest_ground__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="10.0 10.0 0.05" contype="1" conaffinity="1" friction="0.45 0.6 0.01" />
+    </body>
+    <body name="procedural__ce1181e7_abe1_4fdf_894e_1eed30a00e41__0" pos="0.0 0.0 0.11" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="10.0 10.0 0.11" material="procedural__ce1181e7_abe1_4fdf_894e_1eed30a00e41__0_material" />
+      <geom group="3" name="procedural__ce1181e7_abe1_4fdf_894e_1eed30a00e41__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="10.0 10.0 0.11" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+    </body>
+    <body name="procedural__20239ac7_5ae3_4521_924d_53f6bf83915c__0" pos="4.0 4.0 0.72" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__20239ac7_5ae3_4521_924d_53f6bf83915c__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="500.0" pos="0.0 0.0 0.0" diaginertia="83.33333333333333 83.33333333333333 83.33333333333333" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.5 0.5 0.5" material="procedural__20239ac7_5ae3_4521_924d_53f6bf83915c__0_material" />
+      <geom group="3" name="procedural__20239ac7_5ae3_4521_924d_53f6bf83915c__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.5 0.5 0.5" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__87c3cdcb_67e0_4a8b_9124_abd58dbb6985__0" pos="6.0 4.0 0.72" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__87c3cdcb_67e0_4a8b_9124_abd58dbb6985__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="986.4624000000001" pos="0.0 0.0 0.0" diaginertia="92.06982400000003 92.06982400000003 19.729248000000005" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="cylinder" size="0.2 0.5" material="procedural__87c3cdcb_67e0_4a8b_9124_abd58dbb6985__0_material" />
+      <geom group="3" name="procedural__87c3cdcb_67e0_4a8b_9124_abd58dbb6985__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="cylinder" size="0.2 0.5" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+    </body>
+    <body name="cyberwave_ground_plane" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+      <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="plane" size="0.0 0.0 0.5" material="cyberwave_ground_plane_material" />
+      <geom group="3" name="cyberwave_ground_plane_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="plane" size="0.0 0.0 0.5" contype="1" conaffinity="1" />
+    </body>
+  </worldbody>
+  <equality>
+    <joint joint1="7349844db6cc4d26943fdddd8ed54842__rr_wheel_to_chassis" joint2="7349844db6cc4d26943fdddd8ed54842__fr_wheel_to_chassis" polycoef="0.0 1.0 0 0 0" />
+    <joint joint1="7349844db6cc4d26943fdddd8ed54842__rl_wheel_to_chassis" joint2="7349844db6cc4d26943fdddd8ed54842__fl_wheel_to_chassis" polycoef="0.0 1.0 0 0 0" />
+  </equality>
+  <actuator>
+    <velocity name="7349844db6cc4d26943fdddd8ed54842__fl_wheel_to_chassis_velocity" joint="7349844db6cc4d26943fdddd8ed54842__fl_wheel_to_chassis" ctrlrange="-19.69 19.69" forcerange="-20.0 20.0" kv="20.0" />
+    <velocity name="7349844db6cc4d26943fdddd8ed54842__fr_wheel_to_chassis_velocity" joint="7349844db6cc4d26943fdddd8ed54842__fr_wheel_to_chassis" ctrlrange="-19.69 19.69" forcerange="-20.0 20.0" kv="20.0" />
+  </actuator>
+  <sensor>
+    <gyro name="7349844db6cc4d26943fdddd8ed54842__imu_gyro" site="7349844db6cc4d26943fdddd8ed54842__imu_site" />
+    <accelerometer name="7349844db6cc4d26943fdddd8ed54842__imu_accelerometer" site="7349844db6cc4d26943fdddd8ed54842__imu_site" />
+    <framequat name="7349844db6cc4d26943fdddd8ed54842__imu_framequat" objtype="site" objname="7349844db6cc4d26943fdddd8ed54842__imu_site" />
+  </sensor>
+</mujoco>

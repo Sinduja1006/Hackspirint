@@ -1,0 +1,17 @@
+{
+  "_note": "All zones and animals here are VIRTUAL and SIMULATED. Units are metres.",
+  "base": [0.0, 0.0],
+  "waypoints": [[2.0, 4.0], [8.0, 4.0], [8.0, 0.0]],
+  "corridor": {"x_min": -1.5, "x_max": 9.5, "y_min": -3.0, "y_max": 7.0},
+  "wildlife_zones": [
+    {"name": "deer_resting_area", "x": 4.5, "y": -0.3, "radius": 1.0}
+  ],
+  "wildlife_markers": [],
+  "ambient": {"temperature_c": 27.0, "humidity_pct": 65.0, "air_quality_index": 40.0,
+              "smoke_ppm": 0.0, "co2_ppm": 420.0, "gas_ppm": 0.0, "sound_db": 38.0},
+  "environment_zones": [
+    {"name": "smoke_patch", "x": 8.0, "y": 2.0, "radius": 0.8,
+     "readings": {"smoke_ppm": 180.0, "temperature_c": 36.0, "air_quality_index": 190.0}}
+  ],
+  "battery_start_pct": 100.0
+}

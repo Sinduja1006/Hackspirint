@@ -1,0 +1,1 @@
+"""WildGuard navigation package."""

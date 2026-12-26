@@ -1,0 +1,96 @@
+{
+  "environment_uuid": "53d92fa7-e155-48e3-a1d6-37702a5f1dfd",
+  "generated_at": "2026-12-26T03:28:26.976159+00:00",
+  "policies": [
+    {
+      "adapter": null,
+      "artifact_backed": false,
+      "artifact_manifest": null,
+      "artifact_readiness": "not_required",
+      "artifact_status": null,
+      "asset_registry_id": "rover-robotics/rover-pro-4wd",
+      "asset_uuid": "5762cd30-e72c-4475-b900-6e55ae5833ef",
+      "controller_policy_catalog_key": null,
+      "controller_policy_slug": null,
+      "controller_policy_uuid": null,
+      "controller_ref": null,
+      "enabled": false,
+      "execution_contract": null,
+      "execution_quality": "runtime_adapter",
+      "joint_output_expected": false,
+      "missing_requirements": [
+        "controller_policy",
+        "runtime_target"
+      ],
+      "mlmodel_catalog_key": null,
+      "mlmodel_slug": null,
+      "mlmodel_uuid": null,
+      "output_contract": null,
+      "policy_adapter": null,
+      "policy_config": null,
+      "policy_output_contract": null,
+      "policy_ref": null,
+      "readiness": "needs_setup",
+      "reason": null,
+      "requires_policy_file": false,
+      "runtime_kind": "simulation",
+      "simulation_backend": "mujoco",
+      "twin_name": "Rover Robotics Rover Pro 4WD",
+      "twin_uuid": "7349844d-b6cc-4d26-943f-dddd8ed54842",
+      "warnings": [
+        "missing_default_controller"
+      ]
+    }
+  ],
+  "procedural_primitives": [
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__forest_ground__0",
+      "dynamic": false,
+      "external_id": "forest-ground",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__ce1181e7_abe1_4fdf_894e_1eed30a00e41__0",
+      "dynamic": false,
+      "external_id": "ce1181e7-abe1-4fdf-894e-1eed30a00e41",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__20239ac7_5ae3_4521_924d_53f6bf83915c__0",
+      "dynamic": true,
+      "external_id": "20239ac7-5ae3-4521-924d-53f6bf83915c",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__87c3cdcb_67e0_4a8b_9124_abd58dbb6985__0",
+      "dynamic": true,
+      "external_id": "87c3cdcb-67e0-4a8b-9124-abd58dbb6985",
+      "fixed_base": false
+    }
+  ],
+  "runtime_kind": "simulation",
+  "sha256": "4728b94f4dbaf13abbc7f07ddad89bc71c61c08f20342d00c3969d522bf38e18",
+  "simulation_backend": "mujoco",
+  "twin_root_anchors": {},
+  "version": "simulation_policy_manifest.v1"
+}
