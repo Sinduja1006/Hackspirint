@@ -1,6 +1,6 @@
 # Test results
 
-Generated 2026-12-26 04:27 UTC by `pytest`. Python 3.10.20, MuJoCo 3.17.0, Linux. All results are from LOCAL SIMULATION, not Cyberwave or hardware.
+Generated 2026-12-26 05:31 UTC by `pytest`. Python 3.12.10, MuJoCo 4.2.0, Windows. All results are from LOCAL SIMULATION, not Cyberwave or hardware.
 
 | Test | Initial conditions | Expected | Actual | Result |
 |---|---|---|---|---|
@@ -12,9 +12,9 @@ Generated 2026-12-26 04:27 UTC by `pytest`. Python 3.10.20, MuJoCo 3.17.0, Linux
 | test_04_emergency_stop | Driving at 0.50 m/s | stopped within 0.5 s and stays stopped | stopped in 0.1 s, speed 2 s later 0.000 m/s | PASS |
 | test_manual_keyboard_and_deadman | One UP key press, then nothing (simulated key events) | moves, stops by itself, X blocks further motion | moved 0.15 m, speed while held 0.29, after 0.001 m/s | PASS |
 | test_05_imu_reading | Stationary, heading 1.000 rad | heading matches; gravity about 9.81 m/s^2 | yaw 1.000 rad, accel z 9.81 | PASS |
-| test_09_waypoint_navigation | Spawn; 3 waypoints | all reached in order, each within 0.25 m | COMPLETE; errors [0.2, 0.19, 0.2] m in 17.3 s | PASS |
+| test_09_waypoint_navigation | Spawn; 3 waypoints | all reached in order, each within 0.25 m | COMPLETE; errors [0.2, 0.19, 0.19] m in 17.3 s | PASS |
 | test_10_return_to_base | Spawn; one waypoint then base | ends within 0.25 m of base | COMPLETE; 0.18 m from base | PASS |
-| test_full_demo_mission | config/mission.json as shipped | COMPLETE, no contact, never in the wildlife zone | COMPLETE in 85.4 s; contacts 0; closest to zone 0.49 m; 3 alerts | PASS |
+| test_full_demo_mission | config/mission.json as shipped | COMPLETE, no contact, never in the wildlife zone | COMPLETE in 84.8 s; contacts 0; closest to zone 0.49 m; 3 alerts | PASS |
 | test_06_lidar_distance | Facing the box from x=1 | range within 0.1 m of 2.33 m | 2.33 m | PASS |
 | test_07_obstacle_detection | Box face 0.9 m ahead of rover centre | clearance about 0.63 m; box appears in map | clearance 0.63 m; 5 map cells on the box | PASS |
 | test_safety_stop_before_collision | Driven straight at the box for 10 s (no planner) | stops with 0.2 m or more gap | gap 0.35 m, contact False | PASS |
